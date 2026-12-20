@@ -1,5 +1,5 @@
 const repo = 'imperiumhq/cdn'
-const folders = /^(brand|games|art|shots)\/[a-z0-9][a-z0-9/.-]*$/
+const folders = /^(brand|games|art|shots|email)\/[a-z0-9][a-z0-9/.-]*$/
 const pinned = /^(v\d+(\.\d+){0,2}|[0-9a-f]{40})$/
 const types = {
   webp: 'image/webp',
