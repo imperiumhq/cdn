@@ -1,0 +1,264 @@
+{
+  "files": {
+    "brand/mark.svg": {
+      "size": 359,
+      "sha256": "811ef4a701df203f"
+    },
+    "games/7dtd.webp": {
+      "size": 11890,
+      "sha256": "1d06e998c92242ca"
+    },
+    "games/ark.webp": {
+      "size": 15346,
+      "sha256": "41ee4b82f12559b8"
+    },
+    "games/carbon.webp": {
+      "size": 1036,
+      "sha256": "86d0afbc6b4fe0f7"
+    },
+    "games/conan.webp": {
+      "size": 19890,
+      "sha256": "30fe1da9f3ad1fa6"
+    },
+    "games/dayz-banner.webp": {
+      "size": 25384,
+      "sha256": "c291318d713c51de"
+    },
+    "games/dayz.webp": {
+      "size": 6654,
+      "sha256": "2a1d7bd7450b3588"
+    },
+    "games/esx.webp": {
+      "size": 1330,
+      "sha256": "b7bb574d60258704"
+    },
+    "games/fabric.webp": {
+      "size": 1614,
+      "sha256": "30e1093499da22fb"
+    },
+    "games/fivem.svg": {
+      "size": 807,
+      "sha256": "41ea9ef18770df37"
+    },
+    "games/forge.webp": {
+      "size": 1172,
+      "sha256": "f3a6968293d7f95d"
+    },
+    "games/garrysmod-banner.webp": {
+      "size": 10198,
+      "sha256": "e141e3142571d225"
+    },
+    "games/garrysmod-logo.webp": {
+      "size": 8498,
+      "sha256": "8abff35841cc342b"
+    },
+    "games/garrysmod.webp": {
+      "size": 4176,
+      "sha256": "69ab2f63bf7df5ca"
+    },
+    "games/minecraft.svg": {
+      "size": 3387,
+      "sha256": "7601f9222dc3f93d"
+    },
+    "games/neoforge.webp": {
+      "size": 2256,
+      "sha256": "56e14af066a718b3"
+    },
+    "games/ox.webp": {
+      "size": 3628,
+      "sha256": "ebe068a7b721d4d9"
+    },
+    "games/oxide.webp": {
+      "size": 1298,
+      "sha256": "141dcf266a4d85a9"
+    },
+    "games/palworld-banner.webp": {
+      "size": 28184,
+      "sha256": "4891136d0f36f2be"
+    },
+    "games/palworld.webp": {
+      "size": 20682,
+      "sha256": "3358e615370ef388"
+    },
+    "games/papermc.webp": {
+      "size": 2932,
+      "sha256": "91056716e2895c08"
+    },
+    "games/purpur.webp": {
+      "size": 5548,
+      "sha256": "3776b3bcce539c6d"
+    },
+    "games/qbcore.webp": {
+      "size": 1300,
+      "sha256": "853206c1b98e601b"
+    },
+    "games/rust.webp": {
+      "size": 7022,
+      "sha256": "62f2462dc4e2dacc"
+    },
+    "games/satisfactory.webp": {
+      "size": 8252,
+      "sha256": "ce85c1bced0c7e98"
+    },
+    "games/terraria.webp": {
+      "size": 18218,
+      "sha256": "8f3ddb62a189dc5e"
+    },
+    "games/unturned-banner.webp": {
+      "size": 4902,
+      "sha256": "7e940b15487c1a62"
+    },
+    "games/unturned.webp": {
+      "size": 11750,
+      "sha256": "c2dba2cdd5fdd718"
+    },
+    "games/valheim.webp": {
+      "size": 27800,
+      "sha256": "25c89177541849da"
+    },
+    "games/vrising.webp": {
+      "size": 3872,
+      "sha256": "96be9ab3b570084f"
+    },
+    "games/zomboid-banner.webp": {
+      "size": 31076,
+      "sha256": "5366aec5fd6c73c0"
+    },
+    "games/zomboid.webp": {
+      "size": 13470,
+      "sha256": "900d4d4605e0ab9a"
+    },
+    "art/cloud-hosted-ink.webp": {
+      "size": 182094,
+      "sha256": "6df6d48079a06ce2"
+    },
+    "art/cloud-self-ink.webp": {
+      "size": 149976,
+      "sha256": "33b4fc019db26e10"
+    },
+    "art/mercatus-banner-ink.webp": {
+      "size": 316466,
+      "sha256": "611caf61b5e8b1f3"
+    },
+    "art/mercatus-darkrp-ink.webp": {
+      "size": 80746,
+      "sha256": "a35d2b00fd87cd71"
+    },
+    "art/mercatus-esx-ink.webp": {
+      "size": 89498,
+      "sha256": "162cc7e386319c66"
+    },
+    "art/mercatus-paper-ink.webp": {
+      "size": 121868,
+      "sha256": "0f265b429360e61e"
+    },
+    "art/mercatus-qbcore-ink.webp": {
+      "size": 158258,
+      "sha256": "97aa1f5c69a1878f"
+    },
+    "art/mercatus-rust-ink.webp": {
+      "size": 70152,
+      "sha256": "2ffe9512f3d4071c"
+    },
+    "art/mercatus-valheim-ink.webp": {
+      "size": 76142,
+      "sha256": "e074fad7a838c727"
+    },
+    "shots/console-dark.webp": {
+      "size": 179956,
+      "sha256": "6e1a655569fcf161"
+    },
+    "shots/console-light.webp": {
+      "size": 185998,
+      "sha256": "dcc0be45705a28f4"
+    },
+    "shots/crop-backups-dark.webp": {
+      "size": 168752,
+      "sha256": "ca4bfb3777779aee"
+    },
+    "shots/crop-backups-light.webp": {
+      "size": 190386,
+      "sha256": "ce1ac9816f8a7f6c"
+    },
+    "shots/crop-console-dark.webp": {
+      "size": 84070,
+      "sha256": "34584434648c8c7c"
+    },
+    "shots/crop-console-light.webp": {
+      "size": 86830,
+      "sha256": "ac3e3cb434d8fe00"
+    },
+    "shots/crop-people-dark.webp": {
+      "size": 61850,
+      "sha256": "65ce137fc900ed2c"
+    },
+    "shots/crop-people-light.webp": {
+      "size": 64214,
+      "sha256": "27dbee2a70b34dba"
+    },
+    "shots/crop-players-dark.webp": {
+      "size": 51240,
+      "sha256": "cbbed54f61de71ea"
+    },
+    "shots/crop-players-light.webp": {
+      "size": 53954,
+      "sha256": "5564f60814368109"
+    },
+    "shots/crop-plugins-dark.webp": {
+      "size": 98666,
+      "sha256": "d93b89e02bb532c4"
+    },
+    "shots/crop-plugins-light.webp": {
+      "size": 102368,
+      "sha256": "6eded06fc9e8be22"
+    },
+    "shots/crop-versions-dark.webp": {
+      "size": 83040,
+      "sha256": "cce826f4a0c90c13"
+    },
+    "shots/crop-versions-light.webp": {
+      "size": 86944,
+      "sha256": "b292d905d65ab677"
+    },
+    "shots/home-dark.webp": {
+      "size": 145220,
+      "sha256": "a40a960e9937cd82"
+    },
+    "shots/home-light.webp": {
+      "size": 156782,
+      "sha256": "f116f259515f9d15"
+    },
+    "shots/overview-dark.webp": {
+      "size": 214480,
+      "sha256": "c49bfcb7ebb61a87"
+    },
+    "shots/overview-light.webp": {
+      "size": 225314,
+      "sha256": "49c19dbeea1ac1d4"
+    },
+    "shots/plugins-dark.webp": {
+      "size": 202330,
+      "sha256": "2440d381e6e85d60"
+    },
+    "shots/plugins-light.webp": {
+      "size": 210022,
+      "sha256": "4211dbf371c19c9b"
+    },
+    "shots/setup-dark.webp": {
+      "size": 76826,
+      "sha256": "524b9b900dfe8860"
+    },
+    "shots/setup-light.webp": {
+      "size": 80890,
+      "sha256": "d0b07c168c28b386"
+    },
+    "shots/versions-dark.webp": {
+      "size": 171332,
+      "sha256": "57a4673d1a7f56bc"
+    },
+    "shots/versions-light.webp": {
+      "size": 179734,
+      "sha256": "62e4874e47af2d61"
+    }
+  }
+}
