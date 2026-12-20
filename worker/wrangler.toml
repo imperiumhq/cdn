@@ -1,7 +1,5 @@
 name = "imperium-cdn"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
-workers_dev = true
-
-# When imperiumpanel.com is on Cloudflare, add the route below and deploy with: npx wrangler deploy
-# routes = [{ pattern = "cdn.imperiumpanel.com", custom_domain = true }]
+workers_dev = false
+routes = [{ pattern = "cdn.imperiumpanel.com", custom_domain = true }]

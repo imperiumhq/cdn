@@ -4,17 +4,19 @@ Images and other static files for the Imperium website, docs and panel: the bran
 
 ## Using a file
 
-Every file is served from jsDelivr, straight from this repo:
+Every file is served from `cdn.imperiumpanel.com`, straight from this repo:
 
 ```
-https://cdn.jsdelivr.net/gh/imperiumhq/cdn@main/games/rust.webp
+https://cdn.imperiumpanel.com/games/rust.webp
 ```
 
-For a file that must never change under you, pin a tag instead of `main`:
+For a file that must never change under you, pin a tag:
 
 ```
-https://cdn.jsdelivr.net/gh/imperiumhq/cdn@v1.0.0/games/rust.webp
+https://cdn.imperiumpanel.com/@v1.0.0/games/rust.webp
 ```
+
+jsDelivr mirrors the same files as a backup: `https://cdn.jsdelivr.net/gh/imperiumhq/cdn@v1.0.0/games/rust.webp`.
 
 `manifest.json` lists every file with its size and a short SHA-256, so tools can check what is available.
 
@@ -31,7 +33,7 @@ https://cdn.jsdelivr.net/gh/imperiumhq/cdn@v1.0.0/games/rust.webp
 - So the website and panel always pin a tag. To ship new files, push them, then tag a new version and point the site at it.
 - Tagged files (`@v1.0.0`) are cached for a year and never change.
 
-`cdn.imperiumpanel.com` will serve the same paths through the Cloudflare Worker in [worker/](worker), cached at the edge: `cdn.imperiumpanel.com/games/rust.webp` for `main`, and `cdn.imperiumpanel.com/@v1.0.0/games/rust.webp` for a tag.
+`cdn.imperiumpanel.com` runs the Cloudflare Worker in [worker/](worker). Files from `main` are cached for an hour, and pinned tags or commits for a year. Deploy changes with `npx wrangler deploy` in `worker/`.
 
 ## Adding a file
 
