@@ -26,6 +26,7 @@ jsDelivr mirrors the same files as a backup: `https://cdn.jsdelivr.net/gh/imperi
 | `games/` | Logos and banners for games and frameworks |
 | `art/` | Engraving art used on the website. Sources are in [art/SOURCES.md](art/SOURCES.md) |
 | `shots/` | Panel screenshots, each in a light and a dark version |
+| `email/` | Header art and the white logo for Imperium emails, as PNG because mail apps do not all show WebP. Made by `scripts/email-art.py` |
 
 ## Caching
 

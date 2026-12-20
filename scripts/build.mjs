@@ -4,7 +4,7 @@ import { join, dirname, relative } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
-const folders = ['brand', 'games', 'art', 'shots']
+const folders = ['brand', 'games', 'art', 'shots', 'email']
 const types = { webp: 1, svg: 1, png: 1, jpg: 1, avif: 1, woff2: 1, ico: 1 }
 const limit = 1024 * 1024
 const problems = []

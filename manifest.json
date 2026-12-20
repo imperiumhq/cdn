@@ -263,6 +263,14 @@
     "shots/versions-light.webp": {
       "size": 179734,
       "sha256": "62e4874e47af2d61"
+    },
+    "email/header-band.png": {
+      "size": 2846,
+      "sha256": "bd3eac05a4c64173"
+    },
+    "email/logo-white.png": {
+      "size": 2598,
+      "sha256": "d2f67ac1e0b1cc77"
     }
   }
 }
